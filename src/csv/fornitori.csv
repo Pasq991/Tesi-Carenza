@@ -1,0 +1,601 @@
+﻿IdFornitore,NomeAzienda,CategoriaServizio,Zona
+1,Gori e figli,Produzione e Materie Prime,Puglia
+2,"Bruno, Lombroso e Mazzi Group",Catering e Ristorazione,Veneto
+3,"Trevisan, Balla e Anichini e figli",Manutenzione e Pulizie,Campania
+4,"Musatti, Babati e Cesarotti Group",Produzione e Materie Prime,Liguria
+5,Foscari s.r.l.,Servizi Legali e Contabili,Lazio
+6,Bosurgi-Ferrata s.r.l.,Marketing e Comunicazione,Veneto
+7,Vigorelli-Mancini e figli,Produzione e Materie Prime,Piemonte
+8,Filzi SPA,Consulenza IT e Software,Abruzzo
+9,Tamborini-Pertile s.r.l.,Produzione e Materie Prime,Liguria
+10,Juvara-Branciforte SPA,Manutenzione e Pulizie,Trentino-Alto Adige
+11,"Cagnotto, Fo e Guicciardini SPA",Sicurezza e Vigilanza,Trentino-Alto Adige
+12,"Caffarelli, Goldstein e Sagese SPA",Manutenzione e Pulizie,Sardegna
+13,Vespa e figli,Logistica e Trasporti,Sardegna
+14,Cristoforetti-Ponti Group,Servizi Legali e Contabili,Piemonte
+15,Gramsci-Vigliotti s.r.l.,Produzione e Materie Prime,Calabria
+16,Barozzi-Rosselli e figli,Logistica e Trasporti,Abruzzo
+17,Cainero SPA,Sicurezza e Vigilanza,Molise
+18,"Gemito, Durante e Fiorucci Group",Marketing e Comunicazione,Abruzzo
+19,Lucarelli-Vezzali Group,Catering e Ristorazione,Trentino-Alto Adige
+20,Curiel-Muti SPA,Catering e Ristorazione,Friuli-Venezia Giulia
+21,Orlando s.r.l.,Logistica e Trasporti,Lombardia
+22,Simeoni Group,Logistica e Trasporti,Puglia
+23,Cagnin SPA,Marketing e Comunicazione,Sardegna
+24,Borromini-Manacorda Group,Marketing e Comunicazione,Lazio
+25,"Contarini, Nordio e Manacorda Group",Forniture Ufficio,Toscana
+26,Salata-Montesano s.r.l.,Energia e Telecomunicazioni,Lazio
+27,Bernetti-Scaduto SPA,Energia e Telecomunicazioni,Calabria
+28,Maspero-Chiesa e figli,Servizi Legali e Contabili,Liguria
+29,"Samele, Pincherle e Interiano SPA",Catering e Ristorazione,Trentino-Alto Adige
+30,"Zamorani, Gritti e Ubaldi Group",Produzione e Materie Prime,Valle d'Aosta
+31,"Sandi, Armellini e Ferrari SPA",Servizi Legali e Contabili,Molise
+32,Balotelli-Badoglio s.r.l.,Sicurezza e Vigilanza,Marche
+33,Venditti-Mengolo SPA,Forniture Ufficio,Puglia
+34,Granatelli-Pagnotto e figli,Servizi Legali e Contabili,Liguria
+35,Miniati Group,Energia e Telecomunicazioni,Sicilia
+36,"Maffei, Franceschi e Bonolis e figli",Marketing e Comunicazione,Puglia
+37,Deledda Group,Consulenza IT e Software,Valle d'Aosta
+38,Valmarana Group,Produzione e Materie Prime,Valle d'Aosta
+39,Mazzacurati-Valentino Group,Manutenzione e Pulizie,Valle d'Aosta
+40,Ziani s.r.l.,Manutenzione e Pulizie,Calabria
+41,"Giammusso, Monteverdi e Petrocelli e figli",Forniture Ufficio,Veneto
+42,Trussardi SPA,Energia e Telecomunicazioni,Sicilia
+43,"Angeli, Ciampi e Greggio SPA",Forniture Ufficio,Veneto
+44,"Spinelli, Lanfranchi e Leonetti s.r.l.",Sicurezza e Vigilanza,Valle d'Aosta
+45,Puglisi s.r.l.,Catering e Ristorazione,Puglia
+46,"Ceri, Casagrande e Bova Group",Logistica e Trasporti,Lazio
+47,Giannelli e figli,Marketing e Comunicazione,Umbria
+48,Borghese-Smirnoff SPA,Logistica e Trasporti,Toscana
+49,"Mattarella, Priuli e Argento SPA",Forniture Ufficio,Veneto
+50,Catalano-Gottardi e figli,Servizi Legali e Contabili,Lazio
+51,Pietrangeli-Mortati s.r.l.,Produzione e Materie Prime,Basilicata
+52,Fuseli e figli,Catering e Ristorazione,Lombardia
+53,Schiaparelli-Brambilla s.r.l.,Marketing e Comunicazione,Umbria
+54,Bonanno-Verga SPA,Catering e Ristorazione,Toscana
+55,Poerio Group,Marketing e Comunicazione,Campania
+56,"Mazzacurati, Telesio e Fioravanti s.r.l.",Produzione e Materie Prime,Friuli-Venezia Giulia
+57,Fabbri s.r.l.,Sicurezza e Vigilanza,Abruzzo
+58,Marinetti-Donà Group,Forniture Ufficio,Veneto
+59,Polani e figli,Forniture Ufficio,Friuli-Venezia Giulia
+60,Zarlino-Squarcione SPA,Consulenza IT e Software,Piemonte
+61,Inzaghi-Turati Group,Consulenza IT e Software,Piemonte
+62,"Pistoletto, Viviani e Faranda s.r.l.",Catering e Ristorazione,Liguria
+63,"Natta, Panzera e Ligorio Group",Consulenza IT e Software,Lombardia
+64,Piane s.r.l.,Consulenza IT e Software,Abruzzo
+65,Nicolini-Gianinazzi Group,Servizi Legali e Contabili,Campania
+66,"Paltrinieri, Marcacci e Baracca s.r.l.",Produzione e Materie Prime,Calabria
+67,Ariasso-Golgi e figli,Marketing e Comunicazione,Friuli-Venezia Giulia
+68,Giunti SPA,Servizi Legali e Contabili,Basilicata
+69,Falloppio SPA,Sicurezza e Vigilanza,Abruzzo
+70,Montessori-Pulci SPA,Forniture Ufficio,Sicilia
+71,Borrani s.r.l.,Logistica e Trasporti,Puglia
+72,Argento-Bocca SPA,Forniture Ufficio,Liguria
+73,Zacchia-Perozzo Group,Forniture Ufficio,Lazio
+74,Sandi-Morricone Group,Manutenzione e Pulizie,Calabria
+75,"Galiazzo, Lamborghini e Corcos SPA",Produzione e Materie Prime,Calabria
+76,Maccanelli-Gaiatto Group,Forniture Ufficio,Puglia
+77,Sibilia-Bramante s.r.l.,Manutenzione e Pulizie,Emilia-Romagna
+78,"Zamengo, Loredan e Udinesi s.r.l.",Consulenza IT e Software,Lazio
+79,Ferrabosco Group,Servizi Legali e Contabili,Umbria
+80,Pasolini-Rossini s.r.l.,Catering e Ristorazione,Sicilia
+81,Grossi-Grifeo s.r.l.,Logistica e Trasporti,Molise
+82,"Capone, Pucci e Guarneri s.r.l.",Manutenzione e Pulizie,Calabria
+83,Dossi s.r.l.,Energia e Telecomunicazioni,Marche
+84,Trentin-Scamarcio s.r.l.,Forniture Ufficio,Lombardia
+85,"Salvo, Dandolo e Scarpetta s.r.l.",Forniture Ufficio,Friuli-Venezia Giulia
+86,"Ferrucci, Aulenti e Norbiato Group",Consulenza IT e Software,Lombardia
+87,"Ginese, Caironi e Pizzamano Group",Catering e Ristorazione,Marche
+88,Pedrazzini s.r.l.,Sicurezza e Vigilanza,Emilia-Romagna
+89,Filogamo-Tacchini Group,Forniture Ufficio,Veneto
+90,Doglioni-Dossetti SPA,Sicurezza e Vigilanza,Abruzzo
+91,Marrone Group,Produzione e Materie Prime,Molise
+92,"Gangemi, Pergolesi e Romiti s.r.l.",Marketing e Comunicazione,Molise
+93,Foletti-Adinolfi SPA,Produzione e Materie Prime,Veneto
+94,"Grimani, Trebbi e Tasso s.r.l.",Energia e Telecomunicazioni,Campania
+95,Zacco-Toso e figli,Produzione e Materie Prime,Lombardia
+96,"Dallara, Gritti e Pratesi s.r.l.",Energia e Telecomunicazioni,Sardegna
+97,Bodoni-Barillaro Group,Marketing e Comunicazione,Marche
+98,Romano SPA,Marketing e Comunicazione,Marche
+99,"Grimani, Trillini e Medici Group",Energia e Telecomunicazioni,Campania
+100,Dellucci-Respighi Group,Forniture Ufficio,Puglia
+101,Mennea-Asmundo s.r.l.,Catering e Ristorazione,Piemonte
+102,Ruggeri s.r.l.,Marketing e Comunicazione,Sardegna
+103,Stucchi s.r.l.,Sicurezza e Vigilanza,Veneto
+104,Zamorani-Campise Group,Marketing e Comunicazione,Veneto
+105,"Cicilia, Respighi e Fischetti e figli",Marketing e Comunicazione,Calabria
+106,Trezzini-Pininfarina SPA,Consulenza IT e Software,Trentino-Alto Adige
+107,Raimondi Group,Produzione e Materie Prime,Sicilia
+108,Marazzi-Marzorati e figli,Produzione e Materie Prime,Liguria
+109,Cuda-Ruggieri SPA,Consulenza IT e Software,Abruzzo
+110,Sansoni s.r.l.,Produzione e Materie Prime,Friuli-Venezia Giulia
+111,"Ariasso, Ziani e Trebbi Group",Energia e Telecomunicazioni,Emilia-Romagna
+112,Modigliani Group,Logistica e Trasporti,Friuli-Venezia Giulia
+113,Gregorio-Giovine s.r.l.,Energia e Telecomunicazioni,Molise
+114,Zanzi SPA,Consulenza IT e Software,Emilia-Romagna
+115,Tamborini s.r.l.,Logistica e Trasporti,Trentino-Alto Adige
+116,Filogamo-Orengo Group,Logistica e Trasporti,Toscana
+117,Borroni-Spadafora s.r.l.,Consulenza IT e Software,Calabria
+118,"Lerner, Vecellio e Onisto s.r.l.",Marketing e Comunicazione,Molise
+119,"Gentileschi, Paolini e Petralli s.r.l.",Marketing e Comunicazione,Marche
+120,Buonauro-Almagià SPA,Forniture Ufficio,Sardegna
+121,Bernini-Folliero e figli,Consulenza IT e Software,Sicilia
+122,Bocelli s.r.l.,Manutenzione e Pulizie,Lazio
+123,Fabrizi s.r.l.,Consulenza IT e Software,Umbria
+124,Pedroni-Rossi SPA,Energia e Telecomunicazioni,Lombardia
+125,Zamorani s.r.l.,Manutenzione e Pulizie,Lazio
+126,"Accardo, Pascarella e Cimini e figli",Produzione e Materie Prime,Campania
+127,Scotti-Coppola Group,Logistica e Trasporti,Sardegna
+128,Guarato-Boito e figli,Logistica e Trasporti,Sicilia
+129,Iannuzzi-Agostinelli SPA,Logistica e Trasporti,Molise
+130,Babbo-Metella Group,Sicurezza e Vigilanza,Friuli-Venezia Giulia
+131,Morrocco-Nibali SPA,Catering e Ristorazione,Piemonte
+132,Pergolesi e figli,Logistica e Trasporti,Veneto
+133,"Modigliani, Fornaciari e Accardo e figli",Produzione e Materie Prime,Umbria
+134,"Quasimodo, Filangieri e Fischetti e figli",Forniture Ufficio,Calabria
+135,Zaguri-Gramsci Group,Servizi Legali e Contabili,Toscana
+136,Necci e figli,Energia e Telecomunicazioni,Basilicata
+137,Morricone SPA,Energia e Telecomunicazioni,Lombardia
+138,Mercantini-Verri SPA,Energia e Telecomunicazioni,Lazio
+139,Nordio-Goldstein s.r.l.,Marketing e Comunicazione,Marche
+140,"Depero, Agostini e Caboto s.r.l.",Catering e Ristorazione,Friuli-Venezia Giulia
+141,"Ceci, Staglieno e Falier e figli",Energia e Telecomunicazioni,Basilicata
+142,Vespucci e figli,Produzione e Materie Prime,Lazio
+143,"Ungaretti, Tencalla e Scaduto s.r.l.",Forniture Ufficio,Sicilia
+144,Romiti Group,Servizi Legali e Contabili,Puglia
+145,"Cundari, Parmitano e Balotelli Group",Logistica e Trasporti,Molise
+146,Ortolani e figli,Catering e Ristorazione,Veneto
+147,"Brugnaro, Casadei e Ciampi s.r.l.",Consulenza IT e Software,Sicilia
+148,Franscini-Marconi Group,Produzione e Materie Prime,Calabria
+149,Montalcini SPA,Marketing e Comunicazione,Basilicata
+150,Ossola-Franscini e figli,Manutenzione e Pulizie,Lombardia
+151,Ruffini e figli,Servizi Legali e Contabili,Liguria
+152,"Lanfranchi, Bacosi e Sobrero s.r.l.",Energia e Telecomunicazioni,Abruzzo
+153,Amaldi-Chiesa SPA,Logistica e Trasporti,Lombardia
+154,"Ferrante, Foconi e Pisaroni Group",Manutenzione e Pulizie,Veneto
+155,"Curiel, Bellocchio e Cutuli SPA",Catering e Ristorazione,Abruzzo
+156,"Petrucelli, Vivaldi e Mannoia Group",Manutenzione e Pulizie,Sardegna
+157,Bevilacqua e figli,Sicurezza e Vigilanza,Campania
+158,Milanesi-Verga SPA,Manutenzione e Pulizie,Veneto
+159,Antelami-Casini Group,Catering e Ristorazione,Veneto
+160,Pastine Group,Servizi Legali e Contabili,Calabria
+161,Pellico-Monaco s.r.l.,Consulenza IT e Software,Piemonte
+162,Bandello-Druso Group,Manutenzione e Pulizie,Marche
+163,"Moccia, Fabbri e Dallapé Group",Marketing e Comunicazione,Friuli-Venezia Giulia
+164,Malaparte Group,Catering e Ristorazione,Toscana
+165,"Tognazzi, Collina e Capone SPA",Consulenza IT e Software,Campania
+166,Sobrero-Sismondi e figli,Logistica e Trasporti,Friuli-Venezia Giulia
+167,Tasca-Badoer Group,Consulenza IT e Software,Basilicata
+168,Simeoni Group,Servizi Legali e Contabili,Marche
+169,"Fioravanti, Migliaccio e Oliboni e figli",Manutenzione e Pulizie,Trentino-Alto Adige
+170,"Benedetti, Fantozzi e Cossiga e figli",Servizi Legali e Contabili,Umbria
+171,Bersani s.r.l.,Servizi Legali e Contabili,Sardegna
+172,Broggini-Lattuada Group,Servizi Legali e Contabili,Puglia
+173,"Canali, Toselli e Pellegrini s.r.l.",Energia e Telecomunicazioni,Veneto
+174,Rossetti-Anguissola Group,Marketing e Comunicazione,Friuli-Venezia Giulia
+175,Soprano s.r.l.,Manutenzione e Pulizie,Calabria
+176,"Sabbatini, Broggini e Cappelli SPA",Forniture Ufficio,Campania
+177,Montanari-Dalla Group,Catering e Ristorazione,Liguria
+178,"Pulci, Bignardi e Agostini s.r.l.",Consulenza IT e Software,Toscana
+179,Foletti-Dandolo SPA,Consulenza IT e Software,Valle d'Aosta
+180,Vespucci-Canova e figli,Produzione e Materie Prime,Liguria
+181,Bertoli-Munari Group,Produzione e Materie Prime,Puglia
+182,Rismondo-Trezzini Group,Manutenzione e Pulizie,Calabria
+183,Fantoni-Ligorio Group,Logistica e Trasporti,Abruzzo
+184,"Cerquiglini, Bernardi e Altera Group",Consulenza IT e Software,Friuli-Venezia Giulia
+185,"Barese, Fanucci e Faggiani SPA",Energia e Telecomunicazioni,Toscana
+186,Fanucci-Ioppi s.r.l.,Produzione e Materie Prime,Friuli-Venezia Giulia
+187,Sorrentino-Pizzetti SPA,Forniture Ufficio,Sardegna
+188,Carriera s.r.l.,Manutenzione e Pulizie,Sicilia
+189,Govoni s.r.l.,Manutenzione e Pulizie,Abruzzo
+190,Bergoglio-Falloppio SPA,Consulenza IT e Software,Valle d'Aosta
+191,"Mercantini, Pastine e Comeriato e figli",Forniture Ufficio,Campania
+192,"Pagnotto, Toninelli e Peranda e figli",Consulenza IT e Software,Campania
+193,Rastelli-Guglielmi SPA,Logistica e Trasporti,Marche
+194,"Pisani, Emanuelli e Altera s.r.l.",Logistica e Trasporti,Molise
+195,Calvo-Barberini s.r.l.,Forniture Ufficio,Abruzzo
+196,Brancaccio-Alighieri SPA,Marketing e Comunicazione,Campania
+197,Maspero SPA,Servizi Legali e Contabili,Calabria
+198,"Dulbecco, Collodi e Ferrari Group",Manutenzione e Pulizie,Basilicata
+199,Basadonna e figli,Forniture Ufficio,Trentino-Alto Adige
+200,Berrè SPA,Produzione e Materie Prime,Molise
+201,"Faugno, Bevilacqua e Finotto e figli",Produzione e Materie Prime,Abruzzo
+202,"Filogamo, Canetta e Monicelli SPA",Manutenzione e Pulizie,Lombardia
+203,Savorgnan SPA,Sicurezza e Vigilanza,Emilia-Romagna
+204,"Monaco, Briccialdi e Onio Group",Energia e Telecomunicazioni,Veneto
+205,Juvara-Guinizzelli SPA,Forniture Ufficio,Marche
+206,"Giannelli, Maglio e Sobrero SPA",Forniture Ufficio,Trentino-Alto Adige
+207,Broggini Group,Energia e Telecomunicazioni,Basilicata
+208,Pellico e figli,Logistica e Trasporti,Campania
+209,"Mazzanti, Borghese e Toso s.r.l.",Catering e Ristorazione,Piemonte
+210,Serao s.r.l.,Consulenza IT e Software,Liguria
+211,"Nicoletti, Pozzecco e Camilleri SPA",Manutenzione e Pulizie,Abruzzo
+212,Silvestri-Tropea s.r.l.,Consulenza IT e Software,Liguria
+213,"Zito, Ruberto e Ioppi e figli",Logistica e Trasporti,Piemonte
+214,Cardano s.r.l.,Energia e Telecomunicazioni,Marche
+215,"Mascagni, Adinolfi e Rossetti Group",Servizi Legali e Contabili,Lazio
+216,Ravaglioli-Bocca Group,Manutenzione e Pulizie,Lazio
+217,Fallaci s.r.l.,Servizi Legali e Contabili,Umbria
+218,"Piccio, Brunelleschi e Trentini Group",Energia e Telecomunicazioni,Friuli-Venezia Giulia
+219,"Piovani, Cuomo e Guarato e figli",Catering e Ristorazione,Piemonte
+220,Vergassola Group,Forniture Ufficio,Lazio
+221,Callegari SPA,Marketing e Comunicazione,Lazio
+222,"Gentili, Scalera e Duodo s.r.l.",Sicurezza e Vigilanza,Molise
+223,Guarana SPA,Forniture Ufficio,Sardegna
+224,Leonardi-Turati Group,Energia e Telecomunicazioni,Abruzzo
+225,Bombieri-Riccati e figli,Energia e Telecomunicazioni,Campania
+226,Jovinelli-Borsellino SPA,Logistica e Trasporti,Marche
+227,Nibali-Cesarotti s.r.l.,Consulenza IT e Software,Umbria
+228,Trapani s.r.l.,Servizi Legali e Contabili,Basilicata
+229,Cerquiglini SPA,Logistica e Trasporti,Calabria
+230,Casellati-Faggiani SPA,Sicurezza e Vigilanza,Lombardia
+231,"Pugliese, Corradi e Iacobucci Group",Manutenzione e Pulizie,Trentino-Alto Adige
+232,Cappelli-Pellico e figli,Marketing e Comunicazione,Abruzzo
+233,Lamborghini SPA,Marketing e Comunicazione,Friuli-Venezia Giulia
+234,"Rienzo, Ricciardi e Scalfaro s.r.l.",Consulenza IT e Software,Friuli-Venezia Giulia
+235,Mercalli-Maderno SPA,Logistica e Trasporti,Valle d'Aosta
+236,"Farnese, Innocenti e Morosini Group",Manutenzione e Pulizie,Veneto
+237,Sraffa-Veltroni Group,Servizi Legali e Contabili,Piemonte
+238,"Dovara, Ferrata e Fioravanti SPA",Forniture Ufficio,Marche
+239,Bandello-Casaleggio e figli,Catering e Ristorazione,Molise
+240,Andreotti-Crisafulli s.r.l.,Catering e Ristorazione,Sicilia
+241,Bettoni-Soderini e figli,Servizi Legali e Contabili,Emilia-Romagna
+242,Gotti-Casarin e figli,Marketing e Comunicazione,Calabria
+243,Anichini-Tomasini Group,Forniture Ufficio,Lazio
+244,Pometta-Rizzo e figli,Marketing e Comunicazione,Marche
+245,Niscoromni Group,Consulenza IT e Software,Sardegna
+246,Carfagna s.r.l.,Logistica e Trasporti,Campania
+247,"Naccari, Castelli e Passalacqua SPA",Marketing e Comunicazione,Abruzzo
+248,Bertoli-Depero SPA,Manutenzione e Pulizie,Calabria
+249,Bossi-Modugno SPA,Catering e Ristorazione,Toscana
+250,Bajardi s.r.l.,Sicurezza e Vigilanza,Marche
+251,"Anichini, Casellati e Orengo e figli",Produzione e Materie Prime,Trentino-Alto Adige
+252,Rizzo e figli,Catering e Ristorazione,Puglia
+253,"Seddio, Vento e Calvo e figli",Sicurezza e Vigilanza,Campania
+254,Giannini SPA,Servizi Legali e Contabili,Basilicata
+255,Rocca-Zamorani s.r.l.,Sicurezza e Vigilanza,Liguria
+256,"Anguissola, Luna e Scarpa SPA",Manutenzione e Pulizie,Abruzzo
+257,"Garobbio, Flaiano e Anastasi SPA",Forniture Ufficio,Piemonte
+258,"Tuzzolino, Correr e Agnesi SPA",Manutenzione e Pulizie,Toscana
+259,Corradi SPA,Logistica e Trasporti,Sicilia
+260,Respighi SPA,Logistica e Trasporti,Lombardia
+261,Magnani SPA,Catering e Ristorazione,Trentino-Alto Adige
+262,Majewski-Carpaccio Group,Energia e Telecomunicazioni,Puglia
+263,Filzi-Cremonesi e figli,Manutenzione e Pulizie,Puglia
+264,Missoni-Giannelli Group,Forniture Ufficio,Lazio
+265,Pizzetti e figli,Servizi Legali e Contabili,Lazio
+266,Bergoglio-Tosi Group,Marketing e Comunicazione,Emilia-Romagna
+267,"Salandra, Boezio e Chiappetta SPA",Catering e Ristorazione,Toscana
+268,"Bernardini, Soprano e Carpaccio Group",Servizi Legali e Contabili,Sicilia
+269,Donatoni s.r.l.,Marketing e Comunicazione,Emilia-Romagna
+270,"Manolesso, Coardi e Riccardi Group",Sicurezza e Vigilanza,Sardegna
+271,Ferrata e figli,Forniture Ufficio,Lazio
+272,"Bajamonti, Celentano e Bembo SPA",Logistica e Trasporti,Liguria
+273,"Sgarbi, Biagi e Romiti e figli",Marketing e Comunicazione,Friuli-Venezia Giulia
+274,Marenzio-Gianinazzi Group,Marketing e Comunicazione,Umbria
+275,Russo Group,Logistica e Trasporti,Sicilia
+276,Accardo-Tomasini SPA,Forniture Ufficio,Sicilia
+277,Vercelloni-Bragadin e figli,Manutenzione e Pulizie,Veneto
+278,Legnante-Bertoli e figli,Consulenza IT e Software,Toscana
+279,Gritti-Casale Group,Servizi Legali e Contabili,Basilicata
+280,"Perozzo, Antonioni e Micca s.r.l.",Forniture Ufficio,Sicilia
+281,Gelli e figli,Produzione e Materie Prime,Umbria
+282,"Combi, Bocca e Bottigliero SPA",Produzione e Materie Prime,Sardegna
+283,Borromini SPA,Catering e Ristorazione,Sardegna
+284,Antonello s.r.l.,Energia e Telecomunicazioni,Campania
+285,"Majorana, Sauro e Iacovelli Group",Consulenza IT e Software,Campania
+286,Gradenigo-Verri s.r.l.,Produzione e Materie Prime,Calabria
+287,"Rinaldi, Brancaccio e Quasimodo Group",Catering e Ristorazione,Liguria
+288,"Niggli, Tanzini e Raimondi e figli",Marketing e Comunicazione,Puglia
+289,Cibin-Schiaparelli s.r.l.,Catering e Ristorazione,Trentino-Alto Adige
+290,Ferrabosco e figli,Servizi Legali e Contabili,Valle d'Aosta
+291,Trentin-Avogadro SPA,Produzione e Materie Prime,Puglia
+292,"Sabbatini, Franscini e Disdero s.r.l.",Manutenzione e Pulizie,Valle d'Aosta
+293,Chindamo SPA,Sicurezza e Vigilanza,Friuli-Venezia Giulia
+294,"Gradenigo, Foconi e Tebaldi SPA",Logistica e Trasporti,Marche
+295,Cortese s.r.l.,Marketing e Comunicazione,Sicilia
+296,"Cerutti, Celentano e Pontecorvo Group",Servizi Legali e Contabili,Emilia-Romagna
+297,"Fornaciari, Brugnaro e Prodi s.r.l.",Forniture Ufficio,Sicilia
+298,Pellegrini s.r.l.,Catering e Ristorazione,Emilia-Romagna
+299,Agazzi-Ovadia Group,Servizi Legali e Contabili,Friuli-Venezia Giulia
+300,Ottino-Gussoni e figli,Energia e Telecomunicazioni,Piemonte
+301,"Tron, Barbarigo e Durante e figli",Servizi Legali e Contabili,Piemonte
+302,"Saragat, Papafava e Regge Group",Catering e Ristorazione,Lazio
+303,"Rossi, Basadonna e Beffa SPA",Manutenzione e Pulizie,Valle d'Aosta
+304,Carducci SPA,Energia e Telecomunicazioni,Puglia
+305,Lercari-Marazzi s.r.l.,Logistica e Trasporti,Sicilia
+306,"Bandello, Migliaccio e Vanvitelli e figli",Energia e Telecomunicazioni,Sicilia
+307,Garobbio-Gianvecchio e figli,Marketing e Comunicazione,Marche
+308,Errigo-Vigorelli e figli,Consulenza IT e Software,Lombardia
+309,Tamborini-Faugno e figli,Forniture Ufficio,Piemonte
+310,Littizzetto-Virgilio s.r.l.,Logistica e Trasporti,Sardegna
+311,"Pignatti, Murialdo e Canevascini Group",Logistica e Trasporti,Sicilia
+312,Zola-Cilea s.r.l.,Logistica e Trasporti,Friuli-Venezia Giulia
+313,Ungaretti-Marino s.r.l.,Consulenza IT e Software,Friuli-Venezia Giulia
+314,Gigli SPA,Sicurezza e Vigilanza,Piemonte
+315,Ferrata-Bersani Group,Logistica e Trasporti,Valle d'Aosta
+316,Altera-Frescobaldi s.r.l.,Servizi Legali e Contabili,Campania
+317,"Serao, Pisani e Dallara s.r.l.",Consulenza IT e Software,Lazio
+318,Tropea Group,Consulenza IT e Software,Emilia-Romagna
+319,"Gentilini, Zamengo e Porcellato Group",Consulenza IT e Software,Abruzzo
+320,Capuana-Binaghi s.r.l.,Catering e Ristorazione,Toscana
+321,Storladi-Pozzecco SPA,Servizi Legali e Contabili,Piemonte
+322,Redi-Zoppetti e figli,Servizi Legali e Contabili,Toscana
+323,Balbi-Tomasetti SPA,Servizi Legali e Contabili,Campania
+324,"Angiolello, Gulotta e Ruffini s.r.l.",Produzione e Materie Prime,Abruzzo
+325,"Guidotti, Rensi e Bottaro SPA",Consulenza IT e Software,Emilia-Romagna
+326,Telesio-Mercalli e figli,Forniture Ufficio,Sicilia
+327,"Cuda, Morandi e Pietrangeli e figli",Marketing e Comunicazione,Calabria
+328,Ferrucci-Campise e figli,Catering e Ristorazione,Sicilia
+329,Vismara e figli,Catering e Ristorazione,Marche
+330,Pacillo-Ziani Group,Sicurezza e Vigilanza,Abruzzo
+331,Boiardo-Montalcini s.r.l.,Marketing e Comunicazione,Abruzzo
+332,"Bodoni, Trentin e Opizzi Group",Forniture Ufficio,Molise
+333,Nitti-Curci s.r.l.,Logistica e Trasporti,Emilia-Romagna
+334,Merisi s.r.l.,Catering e Ristorazione,Abruzzo
+335,Favata-Bergoglio s.r.l.,Catering e Ristorazione,Lazio
+336,Baggio SPA,Energia e Telecomunicazioni,Puglia
+337,Brambilla Group,Energia e Telecomunicazioni,Umbria
+338,Toselli-Tencalla s.r.l.,Energia e Telecomunicazioni,Campania
+339,"Offredi, Mondadori e Scarponi SPA",Marketing e Comunicazione,Lombardia
+340,"Galtarossa, Marenzio e Bataglia SPA",Energia e Telecomunicazioni,Friuli-Venezia Giulia
+341,"Montessori, Garozzo e Boccherini SPA",Produzione e Materie Prime,Lazio
+342,Pelli-Pinamonte SPA,Servizi Legali e Contabili,Veneto
+343,Liguori-Parpinel e figli,Servizi Legali e Contabili,Lombardia
+344,"Zacchia, Togliatti e Beffa e figli",Catering e Ristorazione,Umbria
+345,Finetti e figli,Catering e Ristorazione,Calabria
+346,Argan-Pepe e figli,Energia e Telecomunicazioni,Liguria
+347,Ligorio Group,Energia e Telecomunicazioni,Marche
+348,"Casale, Ferragni e Bellucci e figli",Servizi Legali e Contabili,Toscana
+349,"Montessori, Giammusso e Barzini Group",Consulenza IT e Software,Sardegna
+350,Fo s.r.l.,Consulenza IT e Software,Sardegna
+351,"Zaccagnini, Cesarotti e Raurica SPA",Servizi Legali e Contabili,Marche
+352,"Greco, Praga e Pagliaro Group",Energia e Telecomunicazioni,Marche
+353,Balla e figli,Manutenzione e Pulizie,Calabria
+354,Zecchini-Gatto e figli,Sicurezza e Vigilanza,Abruzzo
+355,Trentin-Innocenti Group,Energia e Telecomunicazioni,Emilia-Romagna
+356,"Saraceno, Canova e Ligorio e figli",Manutenzione e Pulizie,Campania
+357,Conte-Antonetti e figli,Sicurezza e Vigilanza,Emilia-Romagna
+358,Zaguri s.r.l.,Logistica e Trasporti,Puglia
+359,Casale-Niscoromni e figli,Manutenzione e Pulizie,Calabria
+360,Doglioni-Scaduto s.r.l.,Servizi Legali e Contabili,Sicilia
+361,"Balbi, Porzio e Angiolello e figli",Consulenza IT e Software,Emilia-Romagna
+362,"Tamborini, Trombetta e Mazzi s.r.l.",Manutenzione e Pulizie,Puglia
+363,"Marconi, Vitturi e Schiaparelli Group",Consulenza IT e Software,Liguria
+364,Chiesa s.r.l.,Energia e Telecomunicazioni,Veneto
+365,Toscani-Bombieri SPA,Energia e Telecomunicazioni,Trentino-Alto Adige
+366,Bruno Group,Servizi Legali e Contabili,Puglia
+367,Altera-Campanella SPA,Catering e Ristorazione,Calabria
+368,Gagliano SPA,Manutenzione e Pulizie,Emilia-Romagna
+369,"Udinesi, Tiepolo e Gabbana Group",Energia e Telecomunicazioni,Lombardia
+370,Ughi-Mondadori s.r.l.,Servizi Legali e Contabili,Trentino-Alto Adige
+371,Ponti-Cipolla e figli,Logistica e Trasporti,Puglia
+372,Mancini s.r.l.,Energia e Telecomunicazioni,Liguria
+373,Lancisi-Nitto s.r.l.,Logistica e Trasporti,Abruzzo
+374,"Maglio, Tafuri e Migliaccio e figli",Marketing e Comunicazione,Campania
+375,"Faranda, Longhena e Federici e figli",Marketing e Comunicazione,Emilia-Romagna
+376,Tamburi-Agostinelli s.r.l.,Forniture Ufficio,Piemonte
+377,Pascarella e figli,Consulenza IT e Software,Puglia
+378,"Fagotto, Paruta e Micheletti e figli",Energia e Telecomunicazioni,Emilia-Romagna
+379,"Chinnici, Tasso e Orengo s.r.l.",Produzione e Materie Prime,Abruzzo
+380,"Valguarnera, Mascheroni e Giannelli Group",Catering e Ristorazione,Calabria
+381,Trupiano-Turrini s.r.l.,Consulenza IT e Software,Trentino-Alto Adige
+382,Strangio-Fallaci Group,Consulenza IT e Software,Toscana
+383,Beffa Group,Forniture Ufficio,Veneto
+384,Santorio s.r.l.,Servizi Legali e Contabili,Veneto
+385,Anichini e figli,Logistica e Trasporti,Toscana
+386,"Rensi, Giovine e Riccati s.r.l.",Forniture Ufficio,Sardegna
+387,"Petralli, Boaga e Borgia Group",Sicurezza e Vigilanza,Calabria
+388,Leopardi-Poerio SPA,Produzione e Materie Prime,Emilia-Romagna
+389,"Vittadello, Gottardi e Tomasini s.r.l.",Forniture Ufficio,Trentino-Alto Adige
+390,Ferrara-Camilleri e figli,Marketing e Comunicazione,Basilicata
+391,"Almagià, Taliercio e Ferragni SPA",Consulenza IT e Software,Trentino-Alto Adige
+392,Zito e figli,Logistica e Trasporti,Umbria
+393,"Sgarbi, Monti e Mercati s.r.l.",Consulenza IT e Software,Veneto
+394,Zaccagnini e figli,Catering e Ristorazione,Lazio
+395,"Semitecolo, Visconti e Saracino SPA",Manutenzione e Pulizie,Calabria
+396,Villadicani-Modugno SPA,Servizi Legali e Contabili,Sicilia
+397,Antonucci Group,Logistica e Trasporti,Emilia-Romagna
+398,"Delle, Bova e Modiano SPA",Logistica e Trasporti,Umbria
+399,"Verdone, Persico e Cadorna s.r.l.",Marketing e Comunicazione,Abruzzo
+400,Valmarana-Castiglione e figli,Sicurezza e Vigilanza,Emilia-Romagna
+401,Gabrieli e figli,Sicurezza e Vigilanza,Marche
+402,"Fiorucci, Desio e Giradello e figli",Sicurezza e Vigilanza,Marche
+403,Castelli-Vigliotti Group,Manutenzione e Pulizie,Lazio
+404,Scaramucci-Desio s.r.l.,Marketing e Comunicazione,Abruzzo
+405,"Gioberti, Maglio e Matteotti s.r.l.",Catering e Ristorazione,Campania
+406,Marsili-Udinese Group,Logistica e Trasporti,Umbria
+407,"Venturi, Stein e Geraci e figli",Catering e Ristorazione,Friuli-Venezia Giulia
+408,"Detti, Fornaciari e Ruggeri s.r.l.",Manutenzione e Pulizie,Sicilia
+409,Civaschi Group,Sicurezza e Vigilanza,Trentino-Alto Adige
+410,Cipolla SPA,Logistica e Trasporti,Sicilia
+411,Lombardo s.r.l.,Catering e Ristorazione,Calabria
+412,"Vidoni, Bellucci e Pepe Group",Logistica e Trasporti,Toscana
+413,Bodoni-Scarpetta Group,Marketing e Comunicazione,Lombardia
+414,"Napolitano, Virgilio e Varano e figli",Energia e Telecomunicazioni,Abruzzo
+415,Liverotti s.r.l.,Servizi Legali e Contabili,Sicilia
+416,Scarlatti e figli,Logistica e Trasporti,Lombardia
+417,Pavone e figli,Logistica e Trasporti,Lombardia
+418,Dallapé-Zampa Group,Manutenzione e Pulizie,Puglia
+419,Palazzo-Iannuzzi e figli,Energia e Telecomunicazioni,Calabria
+420,Sanguineti Group,Forniture Ufficio,Piemonte
+421,"Paoletti, Peruzzi e Romagnoli s.r.l.",Catering e Ristorazione,Basilicata
+422,Cociarelli-Badoglio Group,Logistica e Trasporti,Lombardia
+423,"Pepe, Carli e Nibali Group",Consulenza IT e Software,Trentino-Alto Adige
+424,Farnese s.r.l.,Produzione e Materie Prime,Sicilia
+425,Luxardo-Fantozzi Group,Marketing e Comunicazione,Molise
+426,"Sanguineti, Gaito e Pasolini e figli",Sicurezza e Vigilanza,Veneto
+427,Polizzi SPA,Forniture Ufficio,Trentino-Alto Adige
+428,"Donà, Lamborghini e Pirandello Group",Servizi Legali e Contabili,Sardegna
+429,"Abatantuono, Farinelli e Fagotto s.r.l.",Catering e Ristorazione,Sicilia
+430,Greggio SPA,Consulenza IT e Software,Abruzzo
+431,"Salvo, Viviani e Ginesio Group",Produzione e Materie Prime,Friuli-Venezia Giulia
+432,Morellato s.r.l.,Servizi Legali e Contabili,Marche
+433,"Orengo, Giammusso e Cianciolo s.r.l.",Marketing e Comunicazione,Lazio
+434,Ziani-Rosmini s.r.l.,Forniture Ufficio,Puglia
+435,Cociarelli-Riccardi s.r.l.,Marketing e Comunicazione,Marche
+436,Ferrabosco-Ricciardi e figli,Consulenza IT e Software,Campania
+437,Bartoli s.r.l.,Sicurezza e Vigilanza,Piemonte
+438,Ferrari-Musatti e figli,Sicurezza e Vigilanza,Veneto
+439,Niggli-Luna Group,Energia e Telecomunicazioni,Toscana
+440,Germano-Antonioni s.r.l.,Forniture Ufficio,Calabria
+441,Pertini s.r.l.,Energia e Telecomunicazioni,Lazio
+442,Galiazzo e figli,Produzione e Materie Prime,Lombardia
+443,Ortolani Group,Energia e Telecomunicazioni,Lazio
+444,Caccioppoli-Guidotti e figli,Sicurezza e Vigilanza,Basilicata
+445,Vendetti-Malenchini s.r.l.,Produzione e Materie Prime,Veneto
+446,Forza-Gozzano Group,Energia e Telecomunicazioni,Basilicata
+447,Liguori-Solari Group,Sicurezza e Vigilanza,Liguria
+448,Pastine e figli,Produzione e Materie Prime,Marche
+449,"Capuana, Detti e Bazzi e figli",Servizi Legali e Contabili,Piemonte
+450,Gentilini-Toscanini Group,Consulenza IT e Software,Sicilia
+451,Turchetta-Capuana Group,Consulenza IT e Software,Veneto
+452,Comisso-Iannucci SPA,Servizi Legali e Contabili,Basilicata
+453,"Terragni, Badoglio e Babati s.r.l.",Forniture Ufficio,Calabria
+454,Mennea s.r.l.,Consulenza IT e Software,Campania
+455,Beffa-Bazzi Group,Servizi Legali e Contabili,Umbria
+456,Scalfaro-Berlusconi e figli,Energia e Telecomunicazioni,Trentino-Alto Adige
+457,"Mazzacurati, Lombardi e Mattarella e figli",Manutenzione e Pulizie,Lombardia
+458,Lupo-Riccati SPA,Servizi Legali e Contabili,Abruzzo
+459,Campano s.r.l.,Catering e Ristorazione,Umbria
+460,Morricone-Lanfranchi SPA,Servizi Legali e Contabili,Trentino-Alto Adige
+461,Doria-Marsili SPA,Energia e Telecomunicazioni,Puglia
+462,"Finzi, Bellini e Pizzo Group",Logistica e Trasporti,Friuli-Venezia Giulia
+463,Lercari s.r.l.,Logistica e Trasporti,Marche
+464,"Cassarà, Palladio e Tomasetti s.r.l.",Marketing e Comunicazione,Calabria
+465,Verga s.r.l.,Consulenza IT e Software,Trentino-Alto Adige
+466,Gargallo SPA,Marketing e Comunicazione,Marche
+467,Toso SPA,Forniture Ufficio,Piemonte
+468,Cusano-Pacillo s.r.l.,Servizi Legali e Contabili,Umbria
+469,Treccani-Bellò Group,Servizi Legali e Contabili,Campania
+470,Mengolo SPA,Logistica e Trasporti,Umbria
+471,Smirnoff s.r.l.,Manutenzione e Pulizie,Toscana
+472,"Ficino, Zamengo e Marconi SPA",Energia e Telecomunicazioni,Lazio
+473,Zanazzo e figli,Servizi Legali e Contabili,Umbria
+474,Trillini-Cociarelli e figli,Sicurezza e Vigilanza,Veneto
+475,Federico Group,Consulenza IT e Software,Marche
+476,Cantimori-Marcacci e figli,Catering e Ristorazione,Marche
+477,Pezzali-Murialdo SPA,Catering e Ristorazione,Sicilia
+478,Bruscantini-Abatantuono s.r.l.,Sicurezza e Vigilanza,Puglia
+479,"Simeoni, Brambilla e Iadanza SPA",Servizi Legali e Contabili,Emilia-Romagna
+480,Togliatti-Pedrazzini SPA,Manutenzione e Pulizie,Calabria
+481,Bassi-Zabarella SPA,Manutenzione e Pulizie,Liguria
+482,Fantozzi-Mazzocchi SPA,Consulenza IT e Software,Veneto
+483,Tosto-Collina SPA,Forniture Ufficio,Valle d'Aosta
+484,Germano e figli,Energia e Telecomunicazioni,Toscana
+485,Jilani e figli,Sicurezza e Vigilanza,Campania
+486,Calarco Group,Servizi Legali e Contabili,Lazio
+487,"Randazzo, Foscari e Guariento SPA",Energia e Telecomunicazioni,Trentino-Alto Adige
+488,Roth e figli,Catering e Ristorazione,Emilia-Romagna
+489,Grifeo-Treves Group,Manutenzione e Pulizie,Piemonte
+490,"Lopresti, Antonucci e Udinese s.r.l.",Consulenza IT e Software,Piemonte
+491,Niscoromni-Foa Group,Servizi Legali e Contabili,Friuli-Venezia Giulia
+492,Civaschi Group,Consulenza IT e Software,Umbria
+493,"Alfieri, Visconti e Luxardo Group",Marketing e Comunicazione,Calabria
+494,"Mazzacurati, Bazzi e Spadafora s.r.l.",Catering e Ristorazione,Campania
+495,Travaglio e figli,Sicurezza e Vigilanza,Piemonte
+496,"Nolcini, Tamburi e Zichichi SPA",Forniture Ufficio,Valle d'Aosta
+497,Mercati-Cavalcanti s.r.l.,Servizi Legali e Contabili,Marche
+498,"Tuzzolino, Montalti e Castiglione SPA",Consulenza IT e Software,Lazio
+499,Maglio e figli,Sicurezza e Vigilanza,Basilicata
+500,"Chechi, Ortese e Vitturi Group",Manutenzione e Pulizie,Molise
+501,"Deledda, Proietti e Coardi e figli",Catering e Ristorazione,Friuli-Venezia Giulia
+502,Barcaccia-Chittolini e figli,Manutenzione e Pulizie,Marche
+503,Odescalchi-Venditti Group,Forniture Ufficio,Umbria
+504,Staglieno-Fogazzaro e figli,Logistica e Trasporti,Lazio
+505,"Mannoia, Broggini e Marini s.r.l.",Logistica e Trasporti,Toscana
+506,"Fantoni, Comeriato e Onisto SPA",Sicurezza e Vigilanza,Molise
+507,"Pinamonte, Tremonti e Tosto Group",Produzione e Materie Prime,Molise
+508,Vattimo Group,Forniture Ufficio,Veneto
+509,Volterra Group,Produzione e Materie Prime,Lazio
+510,Tirabassi s.r.l.,Produzione e Materie Prime,Campania
+511,"Maglio, Anguillara e Federici e figli",Manutenzione e Pulizie,Piemonte
+512,Fabrizi Group,Consulenza IT e Software,Emilia-Romagna
+513,"Polani, Trombetta e Sonnino SPA",Logistica e Trasporti,Campania
+514,Gaggini-Adinolfi Group,Consulenza IT e Software,Umbria
+515,Palmisano s.r.l.,Produzione e Materie Prime,Veneto
+516,Pietrangeli Group,Marketing e Comunicazione,Trentino-Alto Adige
+517,"Botticelli, Jilani e Totino SPA",Manutenzione e Pulizie,Abruzzo
+518,"Fioravanti, Stucchi e Ceri SPA",Servizi Legali e Contabili,Puglia
+519,Giorgetti-Cundari SPA,Marketing e Comunicazione,Trentino-Alto Adige
+520,Scialpi Group,Forniture Ufficio,Sicilia
+521,"Borgia, Taccola e Montesano SPA",Produzione e Materie Prime,Basilicata
+522,"Vecoli, Botticelli e Camilleri Group",Produzione e Materie Prime,Emilia-Romagna
+523,Dallapé s.r.l.,Forniture Ufficio,Liguria
+524,"Juvara, Galiazzo e Pacillo Group",Servizi Legali e Contabili,Puglia
+525,Piovani e figli,Sicurezza e Vigilanza,Valle d'Aosta
+526,"Abbagnale, Naccari e Gadda s.r.l.",Energia e Telecomunicazioni,Calabria
+527,Curatoli-Schiavone SPA,Sicurezza e Vigilanza,Piemonte
+528,"Petralli, Alighieri e Taliercio e figli",Catering e Ristorazione,Campania
+529,Antonello-Vespa s.r.l.,Servizi Legali e Contabili,Lazio
+530,Spanevello Group,Consulenza IT e Software,Valle d'Aosta
+531,"Pellegrini, Bonino e Storladi e figli",Manutenzione e Pulizie,Trentino-Alto Adige
+532,Rossini-Maffei e figli,Servizi Legali e Contabili,Toscana
+533,"Manolesso, Burcardo e Zamengo s.r.l.",Sicurezza e Vigilanza,Calabria
+534,Branciforte Group,Sicurezza e Vigilanza,Toscana
+535,Bombieri SPA,Energia e Telecomunicazioni,Veneto
+536,Bottigliero s.r.l.,Consulenza IT e Software,Liguria
+537,"Galilei, Balbo e Bongiorno e figli",Produzione e Materie Prime,Sicilia
+538,Roero-Pertini s.r.l.,Consulenza IT e Software,Molise
+539,Antelami-Parri e figli,Marketing e Comunicazione,Basilicata
+540,Bevilacqua-Sonnino Group,Consulenza IT e Software,Abruzzo
+541,Agnesi s.r.l.,Catering e Ristorazione,Friuli-Venezia Giulia
+542,Gregori Group,Logistica e Trasporti,Calabria
+543,"Bettoni, Zacco e Satriani Group",Servizi Legali e Contabili,Lombardia
+544,Bova-Zoppetto SPA,Forniture Ufficio,Sardegna
+545,"Sagnelli, Saffi e Maderno s.r.l.",Marketing e Comunicazione,Puglia
+546,Pavarotti-Grimani SPA,Servizi Legali e Contabili,Umbria
+547,Sermonti Group,Manutenzione e Pulizie,Piemonte
+548,Tasca-Dellucci s.r.l.,Sicurezza e Vigilanza,Lazio
+549,Tarantini-Liguori e figli,Sicurezza e Vigilanza,Marche
+550,Duodo-Loredan SPA,Sicurezza e Vigilanza,Basilicata
+551,"Pontecorvo, Fracci e Pergolesi e figli",Sicurezza e Vigilanza,Campania
+552,Guariento-Montanelli Group,Servizi Legali e Contabili,Basilicata
+553,"Vendetti, Montanelli e Spinola SPA",Logistica e Trasporti,Puglia
+554,"Tafuri, Vecoli e Mazzacurati SPA",Manutenzione e Pulizie,Basilicata
+555,Casalodi-Botticelli SPA,Produzione e Materie Prime,Marche
+556,"Borromeo, Verri e Filippini e figli",Consulenza IT e Software,Valle d'Aosta
+557,Tozzo-Frescobaldi e figli,Produzione e Materie Prime,Puglia
+558,Basadonna-Donarelli s.r.l.,Catering e Ristorazione,Valle d'Aosta
+559,"Ferretti, Cavanna e Dallara Group",Servizi Legali e Contabili,Veneto
+560,"Chiesa, Visconti e Galvani s.r.l.",Produzione e Materie Prime,Friuli-Venezia Giulia
+561,Opizzi-Pratesi Group,Manutenzione e Pulizie,Lombardia
+562,Tozzi Group,Marketing e Comunicazione,Campania
+563,Ruggeri Group,Logistica e Trasporti,Lombardia
+564,"Montanelli, Alfieri e Stradivari s.r.l.",Produzione e Materie Prime,Sicilia
+565,"Gottardi, Borsiere e Gentileschi s.r.l.",Produzione e Materie Prime,Basilicata
+566,Ruffini-Saffi e figli,Consulenza IT e Software,Lazio
+567,Gulotta e figli,Logistica e Trasporti,Sicilia
+568,Barzini s.r.l.,Consulenza IT e Software,Sicilia
+569,Chinnici Group,Catering e Ristorazione,Friuli-Venezia Giulia
+570,"Michelangeli, Guglielmi e Leone Group",Consulenza IT e Software,Lazio
+571,Puglisi-Abba e figli,Catering e Ristorazione,Umbria
+572,Nitto-Rusticucci Group,Logistica e Trasporti,Sicilia
+573,"Boldù, Luciani e Ortese e figli",Sicurezza e Vigilanza,Veneto
+574,Rossini Group,Logistica e Trasporti,Sardegna
+575,"Peruzzi, Tagliafierro e Dandolo s.r.l.",Manutenzione e Pulizie,Marche
+576,Garrone-Puglisi Group,Manutenzione e Pulizie,Marche
+577,"Verga, Doglioni e Rienzo Group",Servizi Legali e Contabili,Trentino-Alto Adige
+578,"Lanfranchi, Zichichi e Toselli Group",Produzione e Materie Prime,Friuli-Venezia Giulia
+579,Stucchi-Beccaria e figli,Marketing e Comunicazione,Piemonte
+580,Turci SPA,Manutenzione e Pulizie,Campania
+581,Borroni Group,Energia e Telecomunicazioni,Piemonte
+582,Orengo-Viola s.r.l.,Energia e Telecomunicazioni,Piemonte
+583,"Mazzanti, Buonauro e Asmundo s.r.l.",Servizi Legali e Contabili,Friuli-Venezia Giulia
+584,Munari Group,Catering e Ristorazione,Lazio
+585,Solari-Pucci SPA,Sicurezza e Vigilanza,Campania
+586,Corradi-Fioravanti e figli,Sicurezza e Vigilanza,Friuli-Venezia Giulia
+587,"Broggini, Romiti e Petruzzi e figli",Produzione e Materie Prime,Piemonte
+588,Letta-Iacovelli SPA,Sicurezza e Vigilanza,Friuli-Venezia Giulia
+589,Traversa-Villarosa Group,Catering e Ristorazione,Umbria
+590,"Taliercio, Gigli e Gagliano SPA",Sicurezza e Vigilanza,Umbria
+591,"Branciforte, Gottardi e Micheletti s.r.l.",Energia e Telecomunicazioni,Veneto
+592,"Toninelli, Caccioppoli e Pasqua e figli",Produzione e Materie Prime,Trentino-Alto Adige
+593,Notarbartolo s.r.l.,Forniture Ufficio,Sardegna
+594,"Chindamo, Treves e Chechi s.r.l.",Servizi Legali e Contabili,Sicilia
+595,"Sorrentino, Foconi e Gaiatto Group",Manutenzione e Pulizie,Marche
+596,Donini-Farinelli s.r.l.,Produzione e Materie Prime,Trentino-Alto Adige
+597,Bragadin-Notarbartolo e figli,Marketing e Comunicazione,Lombardia
+598,Satriani-Zarlino SPA,Sicurezza e Vigilanza,Trentino-Alto Adige
+599,Zanzi-Capecchi e figli,Forniture Ufficio,Veneto
+600,Veneziano-Finzi Group,Manutenzione e Pulizie,Lazio

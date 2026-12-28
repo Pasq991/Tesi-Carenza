@@ -1,0 +1,601 @@
+﻿IdOperatore,Nome,Cognome,Ruolo,Zona
+1,Livio,Gregorio,Operatore Logistico,Basilicata
+2,Ranieri,Foconi,Tecnico Manutentore,Liguria
+3,Claudia,Campanella,Consulente Commerciale,Veneto
+4,Ricciotti,Camanni,Operatore Logistico,Calabria
+5,Guglielmo,Vigliotti,Operatore Logistico,Veneto
+6,Sophia,Giolitti,Assistente Clienti,Valle d'Aosta
+7,Piergiuseppe,Argento,Coordinatore Operativo,Lombardia
+8,Danilo,Papafava,Specialista IT,Campania
+9,Ida,Petrocelli,Consulente Commerciale,Abruzzo
+10,Baldassare,Inzaghi,Coordinatore Operativo,Piemonte
+11,Telemaco,Ubaldi,Specialista IT,Molise
+12,Piergiuseppe,Bonatti,Addetto Consegne,Valle d'Aosta
+13,Ottavio,Rossetti,Consulente Commerciale,Toscana
+14,Jolanda,Soderini,Addetto Consegne,Liguria
+15,Milo,Gritti,Supervisore di Zona,Campania
+16,Iolanda,Celentano,Consulente Commerciale,Liguria
+17,Angelina,Lerner,Tecnico Manutentore,Umbria
+18,Melina,Giacconi,Consulente Commerciale,Veneto
+19,Edoardo,Pagnotto,Consulente Commerciale,Abruzzo
+20,Gustavo,Vergerio,Supervisore di Zona,Marche
+21,Martino,Calgari,Addetto Consegne,Veneto
+22,Ottone,Sansoni,Supervisore di Zona,Marche
+23,Giorgio,Savorgnan,Assistente Clienti,Marche
+24,Monica,Costalonga,Addetto Consegne,Puglia
+25,Niccolò,Zacco,Coordinatore Operativo,Liguria
+26,Sole,Sinisi,Addetto Consegne,Puglia
+27,Concetta,Sibilia,Addetto Consegne,Liguria
+28,Liana,Lercari,Addetto Consegne,Abruzzo
+29,Fiorenzo,Lanfranchi,Specialista IT,Friuli-Venezia Giulia
+30,Antonella,Palladio,Tecnico Manutentore,Toscana
+31,Flavia,Orengo,Operatore Logistico,Calabria
+32,Evangelista,Sagredo,Assistente Clienti,Veneto
+33,Clelia,Grossi,Specialista IT,Campania
+34,Pietro,Amaldi,Addetto Consegne,Molise
+35,Jacopo,Iadanza,Operatore Logistico,Sardegna
+36,Giacomo,Cuomo,Addetto Consegne,Emilia-Romagna
+37,Gino,Tencalla,Coordinatore Operativo,Puglia
+38,Pietro,Govoni,Consulente Commerciale,Emilia-Romagna
+39,Vanessa,Guidone,Assistente Clienti,Emilia-Romagna
+40,Orazio,Samele,Addetto Consegne,Sardegna
+41,Lucio,Ovadia,Operatore Logistico,Puglia
+42,Ludovica,Barzini,Coordinatore Operativo,Puglia
+43,Gino,Cuda,Assistente Clienti,Liguria
+44,Lando,Baresi,Supervisore di Zona,Puglia
+45,Giosuè,Golgi,Tecnico Manutentore,Sardegna
+46,Hugo,Papetti,Specialista IT,Friuli-Venezia Giulia
+47,Adele,Armani,Specialista IT,Piemonte
+48,Piero,Maglio,Coordinatore Operativo,Molise
+49,Leone,Cortese,Coordinatore Operativo,Toscana
+50,Donatella,Pucci,Operatore Logistico,Basilicata
+51,Alberico,Castellitto,Addetto Consegne,Abruzzo
+52,Guido,Muti,Operatore Logistico,Veneto
+53,Tatiana,Mercalli,Supervisore di Zona,Sardegna
+54,Ottone,Oliboni,Assistente Clienti,Marche
+55,Filippo,Veneziano,Operatore Logistico,Puglia
+56,Ricciotti,Calarco,Assistente Clienti,Umbria
+57,Donato,Jovinelli,Consulente Commerciale,Calabria
+58,Giorgia,Spadafora,Tecnico Manutentore,Marche
+59,Beppe,Fiorucci,Specialista IT,Marche
+60,Orazio,Chiaramonte,Assistente Clienti,Piemonte
+61,Giacobbe,Basadonna,Addetto Consegne,Marche
+62,Giustino,Armani,Assistente Clienti,Veneto
+63,Achille,Cagnin,Addetto Consegne,Emilia-Romagna
+64,Rolando,Vismara,Tecnico Manutentore,Friuli-Venezia Giulia
+65,Lazzaro,Bajamonti,Tecnico Manutentore,Calabria
+66,Donatello,Torlonia,Consulente Commerciale,Trentino-Alto Adige
+67,Orlando,Caironi,Specialista IT,Emilia-Romagna
+68,Ivo,Marcacci,Supervisore di Zona,Abruzzo
+69,Luisa,Moccia,Assistente Clienti,Molise
+70,Sophia,Detti,Operatore Logistico,Calabria
+71,Armando,Spinola,Specialista IT,Umbria
+72,Marcantonio,Pugliese,Tecnico Manutentore,Veneto
+73,Adelmo,Tafuri,Consulente Commerciale,Sardegna
+74,Fausto,Cilea,Tecnico Manutentore,Puglia
+75,Niccolò,Ramazzotti,Consulente Commerciale,Sardegna
+76,Germana,Guicciardini,Supervisore di Zona,Campania
+77,Greca,Mannoia,Supervisore di Zona,Calabria
+78,Eleanora,Ravaglioli,Specialista IT,Piemonte
+79,Antonello,Campanella,Addetto Consegne,Umbria
+80,Simone,Ossani,Operatore Logistico,Lombardia
+81,Rosaria,Bova,Operatore Logistico,Trentino-Alto Adige
+82,Ugolino,Monte,Tecnico Manutentore,Calabria
+83,Gino,Taliercio,Operatore Logistico,Friuli-Venezia Giulia
+84,Federico,Brunello,Addetto Consegne,Valle d'Aosta
+85,Baccio,Vercelloni,Specialista IT,Veneto
+86,Giosuè,Trincavelli,Addetto Consegne,Calabria
+87,Gaetano,Nordio,Assistente Clienti,Veneto
+88,Adele,Franzese,Specialista IT,Molise
+89,Sabatino,Gramsci,Operatore Logistico,Campania
+90,Fabio,Borghese,Supervisore di Zona,Molise
+91,Gioachino,Barcella,Supervisore di Zona,Valle d'Aosta
+92,Tiziana,Castelli,Specialista IT,Puglia
+93,Laureano,Gozzano,Assistente Clienti,Molise
+94,Maria,Smirnoff,Supervisore di Zona,Valle d'Aosta
+95,Milo,Mantegna,Assistente Clienti,Piemonte
+96,Angelica,Trotta,Addetto Consegne,Lombardia
+97,Luisa,Nicolini,Addetto Consegne,Piemonte
+98,Pietro,Missoni,Consulente Commerciale,Lombardia
+99,Flavio,Comolli,Operatore Logistico,Molise
+100,Nicoletta,Guarana,Supervisore di Zona,Friuli-Venezia Giulia
+101,Coriolano,Majewski,Tecnico Manutentore,Abruzzo
+102,Eugenia,Monicelli,Operatore Logistico,Puglia
+103,Melissa,Migliaccio,Specialista IT,Campania
+104,Livia,Necci,Coordinatore Operativo,Abruzzo
+105,Anita,Sraffa,Addetto Consegne,Valle d'Aosta
+106,Gustavo,Panatta,Addetto Consegne,Abruzzo
+107,Vincenzo,Chiappetta,Specialista IT,Basilicata
+108,Mercedes,Peruzzi,Tecnico Manutentore,Campania
+109,Adelasia,Rubbia,Addetto Consegne,Puglia
+110,Gianpietro,Moschino,Addetto Consegne,Molise
+111,Rosario,Baroffio,Supervisore di Zona,Lazio
+112,Azeglio,Navarria,Consulente Commerciale,Abruzzo
+113,Stefano,Ferragamo,Tecnico Manutentore,Trentino-Alto Adige
+114,Giuseppe,Padovano,Supervisore di Zona,Lazio
+115,Elvira,Tartini,Operatore Logistico,Campania
+116,Viridiana,Maggioli,Specialista IT,Friuli-Venezia Giulia
+117,Concetta,Alfonsi,Coordinatore Operativo,Basilicata
+118,Stefani,Aulenti,Addetto Consegne,Emilia-Romagna
+119,Rembrandt,Tron,Specialista IT,Piemonte
+120,Ramona,Chindamo,Specialista IT,Trentino-Alto Adige
+121,Gioachino,Cavalcanti,Assistente Clienti,Basilicata
+122,Maria,Gianinazzi,Coordinatore Operativo,Umbria
+123,Nico,Tarantino,Addetto Consegne,Sardegna
+124,Matilda,Ughi,Supervisore di Zona,Abruzzo
+125,Danilo,Petralli,Coordinatore Operativo,Basilicata
+126,Filippo,Carfagna,Consulente Commerciale,Abruzzo
+127,Gianmarco,Montanari,Assistente Clienti,Friuli-Venezia Giulia
+128,Lazzaro,Sbarbaro,Tecnico Manutentore,Piemonte
+129,Giampaolo,Fantozzi,Addetto Consegne,Lazio
+130,Luciana,Baggio,Consulente Commerciale,Abruzzo
+131,Cecilia,Praga,Operatore Logistico,Abruzzo
+132,Angelina,Moschino,Supervisore di Zona,Trentino-Alto Adige
+133,Lando,Modigliani,Coordinatore Operativo,Liguria
+134,Saverio,Fallaci,Addetto Consegne,Friuli-Venezia Giulia
+135,Fredo,Casadei,Consulente Commerciale,Molise
+136,Giulio,Pigafetta,Addetto Consegne,Umbria
+137,Piero,Beffa,Coordinatore Operativo,Liguria
+138,Domenico,Ossola,Supervisore di Zona,Veneto
+139,Ottone,Lupo,Operatore Logistico,Campania
+140,Raffaella,Papetti,Tecnico Manutentore,Piemonte
+141,Marcantonio,Lettiere,Addetto Consegne,Valle d'Aosta
+142,Telemaco,Cilea,Specialista IT,Umbria
+143,Matteo,Riccardi,Tecnico Manutentore,Campania
+144,Alderano,Stoppani,Assistente Clienti,Trentino-Alto Adige
+145,Lucio,Giannone,Specialista IT,Umbria
+146,Aldo,Cerutti,Supervisore di Zona,Piemonte
+147,Eugenia,Gasperi,Coordinatore Operativo,Emilia-Romagna
+148,Vincenzo,Porcellato,Addetto Consegne,Lombardia
+149,Paulina,Errani,Specialista IT,Trentino-Alto Adige
+150,Pierangelo,Romano,Tecnico Manutentore,Sicilia
+151,Roberta,Romagnoli,Consulente Commerciale,Abruzzo
+152,Ferdinando,Bodoni,Operatore Logistico,Campania
+153,Gioacchino,Marazzi,Coordinatore Operativo,Piemonte
+154,Eugenia,Randazzo,Coordinatore Operativo,Abruzzo
+155,Alessia,Curci,Specialista IT,Umbria
+156,Giacobbe,Marinetti,Supervisore di Zona,Calabria
+157,Tina,Bernetti,Supervisore di Zona,Friuli-Venezia Giulia
+158,Sergius,Costalonga,Supervisore di Zona,Valle d'Aosta
+159,Roman,Parpinel,Supervisore di Zona,Basilicata
+160,Costanzo,Barillaro,Assistente Clienti,Friuli-Venezia Giulia
+161,Lodovico,Gotti,Operatore Logistico,Marche
+162,Adele,Salata,Operatore Logistico,Sicilia
+163,Elvira,Ferrabosco,Supervisore di Zona,Liguria
+164,Eva,Tasca,Supervisore di Zona,Sicilia
+165,Serena,Lussu,Supervisore di Zona,Liguria
+166,Sandra,Benussi,Specialista IT,Trentino-Alto Adige
+167,Carolina,Borrani,Assistente Clienti,Valle d'Aosta
+168,Serafina,Paoletti,Addetto Consegne,Friuli-Venezia Giulia
+169,Lamberto,Letta,Tecnico Manutentore,Toscana
+170,Antonino,Grifeo,Operatore Logistico,Lazio
+171,Piergiuseppe,Pacelli,Supervisore di Zona,Liguria
+172,Ezio,Grifeo,Specialista IT,Sicilia
+173,Massimo,Traversa,Coordinatore Operativo,Friuli-Venezia Giulia
+174,Massimo,Bonaventura,Operatore Logistico,Veneto
+175,Elena,Argentero,Coordinatore Operativo,Campania
+176,Gino,Sorrentino,Supervisore di Zona,Liguria
+177,Enzio,Gaggini,Coordinatore Operativo,Emilia-Romagna
+178,Flavia,Polesel,Addetto Consegne,Calabria
+179,Azeglio,Petrucelli,Tecnico Manutentore,Valle d'Aosta
+180,Ennio,Valier,Assistente Clienti,Lazio
+181,Liana,Nosiglia,Tecnico Manutentore,Abruzzo
+182,Lisa,Longhena,Coordinatore Operativo,Sicilia
+183,Sole,Duse,Tecnico Manutentore,Sicilia
+184,Annunziata,Gentileschi,Consulente Commerciale,Sardegna
+185,Paoletta,Niscoromni,Assistente Clienti,Puglia
+186,Mercedes,Boccioni,Consulente Commerciale,Basilicata
+187,Victoria,Petrucelli,Supervisore di Zona,Umbria
+188,Osvaldo,Druso,Addetto Consegne,Molise
+189,Coriolano,Lettiere,Operatore Logistico,Veneto
+190,Stefani,Pareto,Tecnico Manutentore,Lombardia
+191,Giovanni,Borromeo,Specialista IT,Trentino-Alto Adige
+192,Angelo,Pavarotti,Operatore Logistico,Lombardia
+193,Eleanora,Scalera,Specialista IT,Puglia
+194,Giulia,Bertoli,Specialista IT,Valle d'Aosta
+195,Sole,Collodi,Addetto Consegne,Marche
+196,Vincenzo,Saracino,Assistente Clienti,Calabria
+197,Marissa,Leonardi,Supervisore di Zona,Lombardia
+198,Torquato,Malatesta,Tecnico Manutentore,Puglia
+199,Licia,Scarpetta,Specialista IT,Toscana
+200,Marcello,Berlusconi,Tecnico Manutentore,Toscana
+201,Romana,Anguissola,Specialista IT,Molise
+202,Alessandro,Malenchini,Supervisore di Zona,Trentino-Alto Adige
+203,Giustino,Argurio,Supervisore di Zona,Trentino-Alto Adige
+204,Amleto,Maccanelli,Tecnico Manutentore,Piemonte
+205,Ermanno,Malacarne,Assistente Clienti,Puglia
+206,Durante,Cicala,Specialista IT,Friuli-Venezia Giulia
+207,Ernesto,Togliatti,Supervisore di Zona,Lazio
+208,Ramona,Trillini,Tecnico Manutentore,Toscana
+209,Enrico,Canali,Assistente Clienti,Marche
+210,Fortunata,Lombardi,Operatore Logistico,Umbria
+211,Vanessa,Luna,Specialista IT,Calabria
+212,Alfredo,Scotti,Consulente Commerciale,Campania
+213,Fulvio,Manunta,Supervisore di Zona,Calabria
+214,Calcedonio,Marangoni,Addetto Consegne,Molise
+215,Rosalia,Raimondi,Consulente Commerciale,Trentino-Alto Adige
+216,Alfredo,Borromeo,Coordinatore Operativo,Trentino-Alto Adige
+217,Renata,Trobbiani,Specialista IT,Friuli-Venezia Giulia
+218,Isabella,Raurica,Supervisore di Zona,Basilicata
+219,Sandra,Vigliotti,Addetto Consegne,Sicilia
+220,Roberta,Maccanelli,Specialista IT,Emilia-Romagna
+221,Ezio,Govoni,Operatore Logistico,Sardegna
+222,Delfino,Cignaroli,Operatore Logistico,Veneto
+223,Patrizia,Brunelleschi,Tecnico Manutentore,Umbria
+224,Osvaldo,Carosone,Coordinatore Operativo,Molise
+225,Ramona,Varano,Coordinatore Operativo,Emilia-Romagna
+226,Guarino,Broschi,Assistente Clienti,Liguria
+227,Eugenia,Aldobrandi,Addetto Consegne,Valle d'Aosta
+228,Tonia,Prada,Assistente Clienti,Campania
+229,Luisa,Borrani,Coordinatore Operativo,Sicilia
+230,Silvio,Trezzini,Coordinatore Operativo,Veneto
+231,Marco,Paolini,Addetto Consegne,Trentino-Alto Adige
+232,Serena,Deledda,Tecnico Manutentore,Liguria
+233,Marco,Puccini,Tecnico Manutentore,Piemonte
+234,Lara,Spinelli,Tecnico Manutentore,Lombardia
+235,Sabatino,Valier,Assistente Clienti,Friuli-Venezia Giulia
+236,Gastone,Bersani,Consulente Commerciale,Trentino-Alto Adige
+237,Ivan,Pepe,Coordinatore Operativo,Veneto
+238,Orazio,Petrassi,Coordinatore Operativo,Toscana
+239,Gian,Zoppetti,Specialista IT,Calabria
+240,Ermes,Casellati,Coordinatore Operativo,Umbria
+241,Piersanti,Garobbio,Consulente Commerciale,Molise
+242,Rosina,Tassoni,Consulente Commerciale,Marche
+243,Adelmo,Rapisardi,Consulente Commerciale,Valle d'Aosta
+244,Sandro,Carullo,Coordinatore Operativo,Toscana
+245,Angelina,Dovara,Operatore Logistico,Emilia-Romagna
+246,Fabrizio,Gilardoni,Specialista IT,Sardegna
+247,Durante,Scarponi,Assistente Clienti,Valle d'Aosta
+248,Rocco,Jacuzzi,Specialista IT,Marche
+249,Iolanda,Pedersoli,Operatore Logistico,Trentino-Alto Adige
+250,Romina,Salvo,Supervisore di Zona,Toscana
+251,Mariana,Valier,Assistente Clienti,Campania
+252,Oreste,Ricciardi,Specialista IT,Friuli-Venezia Giulia
+253,Tatiana,Pinamonte,Assistente Clienti,Piemonte
+254,Lucio,Federico,Consulente Commerciale,Veneto
+255,Nicoletta,Fagiani,Specialista IT,Friuli-Venezia Giulia
+256,Edoardo,Russo,Supervisore di Zona,Piemonte
+257,Carla,Tedesco,Coordinatore Operativo,Trentino-Alto Adige
+258,Licia,Garibaldi,Specialista IT,Valle d'Aosta
+259,Liberto,Tanzini,Assistente Clienti,Marche
+260,Ernesto,Vergerio,Coordinatore Operativo,Puglia
+261,Nadia,Sorrentino,Operatore Logistico,Emilia-Romagna
+262,Ernesto,Silvestri,Specialista IT,Sicilia
+263,Gianna,Lerner,Addetto Consegne,Friuli-Venezia Giulia
+264,Aria,Borroni,Consulente Commerciale,Puglia
+265,Gelsomina,Angiolello,Tecnico Manutentore,Campania
+266,Massimo,Abatantuono,Tecnico Manutentore,Valle d'Aosta
+267,Sabatino,Ferrari,Assistente Clienti,Toscana
+268,Eliana,Toso,Consulente Commerciale,Sardegna
+269,Paola,Desio,Assistente Clienti,Abruzzo
+270,Piero,Cesaroni,Coordinatore Operativo,Basilicata
+271,Berenice,Pace,Consulente Commerciale,Lazio
+272,Roman,Federici,Assistente Clienti,Valle d'Aosta
+273,Griselda,Righi,Specialista IT,Friuli-Venezia Giulia
+274,Fabrizia,Mozart,Consulente Commerciale,Calabria
+275,Amalia,Filippini,Coordinatore Operativo,Molise
+276,Carlo,Casaleggio,Consulente Commerciale,Toscana
+277,Melissa,Sbarbaro,Tecnico Manutentore,Trentino-Alto Adige
+278,Livio,Abbagnale,Consulente Commerciale,Trentino-Alto Adige
+279,Calcedonio,Barsanti,Operatore Logistico,Sicilia
+280,Ettore,Foletti,Addetto Consegne,Puglia
+281,Germana,Serraglio,Operatore Logistico,Trentino-Alto Adige
+282,Mattia,Gradenigo,Supervisore di Zona,Valle d'Aosta
+283,Pasqual,Dellucci,Specialista IT,Toscana
+284,Romeo,Vespa,Addetto Consegne,Sicilia
+285,Galasso,Pascarella,Tecnico Manutentore,Puglia
+286,Licia,Cherubini,Supervisore di Zona,Molise
+287,Vittorio,Falcone,Assistente Clienti,Piemonte
+288,Valerio,Bianchini,Supervisore di Zona,Trentino-Alto Adige
+289,Camilla,Missoni,Addetto Consegne,Sicilia
+290,Agostino,Spinola,Tecnico Manutentore,Liguria
+291,Carolina,Tarantini,Consulente Commerciale,Valle d'Aosta
+292,Paolo,Fattori,Tecnico Manutentore,Friuli-Venezia Giulia
+293,Amedeo,Nicolucci,Specialista IT,Piemonte
+294,Roman,Trevisani,Tecnico Manutentore,Piemonte
+295,Silvia,Valmarana,Assistente Clienti,Lazio
+296,Milo,Cuda,Addetto Consegne,Campania
+297,Rosalia,Nadi,Supervisore di Zona,Liguria
+298,Antonio,Baglioni,Addetto Consegne,Piemonte
+299,Benito,Bombieri,Tecnico Manutentore,Campania
+300,Telemaco,Maggioli,Tecnico Manutentore,Piemonte
+301,Virgilio,Grossi,Addetto Consegne,Veneto
+302,Augusto,Scarfoglio,Operatore Logistico,Friuli-Venezia Giulia
+303,Giuliano,Canetta,Assistente Clienti,Lombardia
+304,Laureano,Fagiani,Specialista IT,Sicilia
+305,Bianca,Colletti,Coordinatore Operativo,Liguria
+306,Marco,Nicolini,Operatore Logistico,Molise
+307,Concetta,Murialdo,Specialista IT,Abruzzo
+308,Ezio,Natta,Addetto Consegne,Sicilia
+309,Diana,Ferrabosco,Supervisore di Zona,Friuli-Venezia Giulia
+310,Sandra,Zarlino,Supervisore di Zona,Campania
+311,Fabia,Gregori,Specialista IT,Lombardia
+312,Beppe,Interminei,Supervisore di Zona,Valle d'Aosta
+313,Virginia,Riccardi,Coordinatore Operativo,Emilia-Romagna
+314,Alberto,Valier,Operatore Logistico,Trentino-Alto Adige
+315,Silvestro,Interiano,Coordinatore Operativo,Marche
+316,Cirillo,Serraglio,Consulente Commerciale,Molise
+317,Leonardo,Guarneri,Operatore Logistico,Emilia-Romagna
+318,Emma,Tresoldi,Consulente Commerciale,Trentino-Alto Adige
+319,Costantino,Zoppetti,Tecnico Manutentore,Liguria
+320,Pasqual,Gaggini,Supervisore di Zona,Lombardia
+321,Zaira,Siffredi,Specialista IT,Veneto
+322,Alessio,Benussi,Tecnico Manutentore,Lombardia
+323,Lando,Bajardi,Specialista IT,Puglia
+324,Bianca,Biagiotti,Specialista IT,Molise
+325,Severino,Bettoni,Specialista IT,Calabria
+326,Elmo,Pininfarina,Consulente Commerciale,Puglia
+327,Cecilia,Pascarella,Addetto Consegne,Marche
+328,Vincentio,Trebbi,Supervisore di Zona,Piemonte
+329,Galasso,Luciani,Coordinatore Operativo,Emilia-Romagna
+330,Fortunata,Giacconi,Specialista IT,Marche
+331,Susanna,Cagnin,Supervisore di Zona,Marche
+332,Giulia,Mazzocchi,Operatore Logistico,Sicilia
+333,Flavio,Almagià,Assistente Clienti,Calabria
+334,Luciano,Petrocelli,Operatore Logistico,Puglia
+335,Dolores,Busoni,Tecnico Manutentore,Trentino-Alto Adige
+336,Uberto,Montalti,Supervisore di Zona,Friuli-Venezia Giulia
+337,Domenico,Pigafetta,Tecnico Manutentore,Valle d'Aosta
+338,Paola,Grossi,Supervisore di Zona,Puglia
+339,Liliana,Pometta,Addetto Consegne,Sardegna
+340,Osvaldo,Modigliani,Supervisore di Zona,Emilia-Romagna
+341,Diana,Agazzi,Specialista IT,Toscana
+342,Raimondo,Grassi,Coordinatore Operativo,Piemonte
+343,Giuliano,Pisani,Tecnico Manutentore,Valle d'Aosta
+344,Bianca,Grimani,Tecnico Manutentore,Lombardia
+345,Lodovico,Botticelli,Addetto Consegne,Lombardia
+346,Vincentio,Mazzocchi,Consulente Commerciale,Valle d'Aosta
+347,Fabrizio,Broschi,Tecnico Manutentore,Friuli-Venezia Giulia
+348,Caterina,Trentin,Tecnico Manutentore,Abruzzo
+349,Osvaldo,Vasari,Specialista IT,Calabria
+350,Caterina,Bazzi,Operatore Logistico,Toscana
+351,Martino,Curci,Assistente Clienti,Marche
+352,Elena,Carocci,Operatore Logistico,Umbria
+353,Paoletta,Lombardi,Operatore Logistico,Sardegna
+354,Delfino,Cuda,Consulente Commerciale,Abruzzo
+355,Romeo,Sgarbi,Consulente Commerciale,Marche
+356,Imelda,Serraglio,Consulente Commerciale,Toscana
+357,Amico,Canevascini,Operatore Logistico,Piemonte
+358,Nedda,Caironi,Consulente Commerciale,Basilicata
+359,Giorgio,Ferrante,Supervisore di Zona,Emilia-Romagna
+360,Gilberto,Baroffio,Operatore Logistico,Umbria
+361,Giacinto,Brugnaro,Specialista IT,Liguria
+362,Diana,Marenzio,Tecnico Manutentore,Campania
+363,Martina,Duse,Consulente Commerciale,Piemonte
+364,Milena,Impastato,Tecnico Manutentore,Valle d'Aosta
+365,Vincenza,Gibilisco,Supervisore di Zona,Puglia
+366,Diana,Ferragamo,Operatore Logistico,Molise
+367,Costanzo,Calgari,Consulente Commerciale,Piemonte
+368,Elladio,Ruffini,Specialista IT,Puglia
+369,Giovanna,Paolucci,Consulente Commerciale,Campania
+370,Paolo,Raimondi,Assistente Clienti,Campania
+371,Liberto,Marenzio,Supervisore di Zona,Campania
+372,Marcello,Ginese,Assistente Clienti,Calabria
+373,Maura,Scalera,Addetto Consegne,Marche
+374,Goffredo,Marconi,Coordinatore Operativo,Campania
+375,Napoleone,Tasso,Addetto Consegne,Lazio
+376,Pasquale,Bandello,Assistente Clienti,Molise
+377,Camilla,Abatantuono,Tecnico Manutentore,Calabria
+378,Benito,Cutrufo,Operatore Logistico,Abruzzo
+379,Marco,Gabbana,Assistente Clienti,Puglia
+380,Marisa,Catalano,Specialista IT,Sardegna
+381,Giustino,Toscani,Supervisore di Zona,Sardegna
+382,Rosalia,Antonini,Specialista IT,Liguria
+383,Alberico,Tencalla,Tecnico Manutentore,Emilia-Romagna
+384,Dante,Costalonga,Operatore Logistico,Trentino-Alto Adige
+385,Temistocle,Tomaselli,Specialista IT,Abruzzo
+386,Ida,Gianinazzi,Coordinatore Operativo,Friuli-Venezia Giulia
+387,Serafina,Brichese,Coordinatore Operativo,Lazio
+388,Ugo,Piccinni,Operatore Logistico,Valle d'Aosta
+389,Amedeo,Barzini,Tecnico Manutentore,Campania
+390,Guarino,Antonioni,Coordinatore Operativo,Abruzzo
+391,Liberto,Bellucci,Consulente Commerciale,Abruzzo
+392,Calcedonio,Bottigliero,Consulente Commerciale,Lazio
+393,Gustavo,Monicelli,Specialista IT,Marche
+394,Eva,Pascarella,Supervisore di Zona,Marche
+395,Giacinto,Zoppetti,Operatore Logistico,Liguria
+396,Ricciotti,Duodo,Operatore Logistico,Veneto
+397,Annalisa,Missoni,Assistente Clienti,Sardegna
+398,Gemma,Vigliotti,Consulente Commerciale,Abruzzo
+399,Sante,Ughi,Specialista IT,Sardegna
+400,Piergiuseppe,Fabbri,Operatore Logistico,Liguria
+401,Virgilio,Zanzi,Consulente Commerciale,Piemonte
+402,Graziella,Ossani,Coordinatore Operativo,Valle d'Aosta
+403,Eliana,Renzi,Tecnico Manutentore,Basilicata
+404,Adriano,Cafarchia,Consulente Commerciale,Puglia
+405,Dario,Prati,Assistente Clienti,Campania
+406,Antonella,Bresciani,Tecnico Manutentore,Basilicata
+407,Annalisa,Tiepolo,Operatore Logistico,Molise
+408,Liliana,Ziani,Operatore Logistico,Toscana
+409,Patrizia,Lombardi,Specialista IT,Sicilia
+410,Bernardo,Giolitti,Operatore Logistico,Trentino-Alto Adige
+411,Marissa,Siffredi,Addetto Consegne,Friuli-Venezia Giulia
+412,Adriano,Pertile,Supervisore di Zona,Valle d'Aosta
+413,Flavia,Scarpetta,Operatore Logistico,Sicilia
+414,Rembrandt,Pasolini,Supervisore di Zona,Basilicata
+415,Stella,Agostini,Coordinatore Operativo,Lombardia
+416,Adele,Ferrari,Consulente Commerciale,Marche
+417,Sonia,Bersani,Coordinatore Operativo,Abruzzo
+418,Antonina,Guarato,Supervisore di Zona,Puglia
+419,Gianfrancesco,Ruggeri,Operatore Logistico,Veneto
+420,Aurora,Taccola,Coordinatore Operativo,Molise
+421,Fiamma,Ferrata,Specialista IT,Sardegna
+422,Daniele,Deledda,Specialista IT,Puglia
+423,Alessandro,Ortese,Consulente Commerciale,Lazio
+424,Costanzo,Gabba,Specialista IT,Marche
+425,Marissa,Villadicani,Assistente Clienti,Puglia
+426,Milo,Olivetti,Consulente Commerciale,Basilicata
+427,Lazzaro,Trotta,Tecnico Manutentore,Campania
+428,Luigi,Moschino,Assistente Clienti,Campania
+429,Donato,Sanguineti,Specialista IT,Puglia
+430,Romina,Boezio,Addetto Consegne,Abruzzo
+431,Salvi,Alfonsi,Tecnico Manutentore,Umbria
+432,Gemma,Biagi,Operatore Logistico,Emilia-Romagna
+433,Fedele,Meucci,Consulente Commerciale,Sardegna
+434,Fausto,Bellini,Tecnico Manutentore,Calabria
+435,Elladio,Onio,Addetto Consegne,Basilicata
+436,Lara,Cibin,Operatore Logistico,Marche
+437,Dario,Siffredi,Tecnico Manutentore,Sardegna
+438,Tina,Stoppani,Tecnico Manutentore,Piemonte
+439,Alderano,Montessori,Coordinatore Operativo,Puglia
+440,Pasquale,Cilea,Tecnico Manutentore,Campania
+441,Carlo,Notarbartolo,Supervisore di Zona,Umbria
+442,Milo,Luria,Specialista IT,Friuli-Venezia Giulia
+443,Nicola,Avogadro,Assistente Clienti,Veneto
+444,Severino,Alonzi,Addetto Consegne,Sicilia
+445,Bartolomeo,Montanelli,Supervisore di Zona,Liguria
+446,Gianfranco,Brenna,Addetto Consegne,Puglia
+447,Gian,Gabbana,Coordinatore Operativo,Trentino-Alto Adige
+448,Greco,Morrocco,Consulente Commerciale,Veneto
+449,Micheletto,Carfagna,Addetto Consegne,Toscana
+450,Piersanti,Paolucci,Specialista IT,Puglia
+451,Lisa,Rossellini,Coordinatore Operativo,Puglia
+452,Saverio,Aldobrandi,Coordinatore Operativo,Marche
+453,Nino,Verdi,Consulente Commerciale,Abruzzo
+454,Anita,Fantini,Operatore Logistico,Piemonte
+455,Stefania,Michelangeli,Specialista IT,Emilia-Romagna
+456,Liana,Paganini,Coordinatore Operativo,Toscana
+457,Piergiuseppe,Asmundo,Coordinatore Operativo,Sicilia
+458,Saverio,Morlacchi,Tecnico Manutentore,Calabria
+459,Martina,Turati,Supervisore di Zona,Sicilia
+460,Rosaria,Tomaselli,Specialista IT,Sicilia
+461,Gioele,Cattaneo,Assistente Clienti,Liguria
+462,Ferdinando,Cesaroni,Tecnico Manutentore,Emilia-Romagna
+463,Baldassare,Golgi,Tecnico Manutentore,Basilicata
+464,Francesco,Bresciani,Consulente Commerciale,Abruzzo
+465,Susanna,Angeli,Tecnico Manutentore,Emilia-Romagna
+466,Ugo,Finotto,Consulente Commerciale,Liguria
+467,Aria,Treccani,Supervisore di Zona,Umbria
+468,Vincenza,Zaccardo,Consulente Commerciale,Umbria
+469,Giada,Basadonna,Supervisore di Zona,Veneto
+470,Ferdinando,Tosi,Coordinatore Operativo,Toscana
+471,Ennio,Orlando,Addetto Consegne,Abruzzo
+472,Gianpietro,Accardo,Coordinatore Operativo,Umbria
+473,Girolamo,Comolli,Specialista IT,Molise
+474,Alderano,Fieramosca,Specialista IT,Puglia
+475,Nicoletta,Salvo,Consulente Commerciale,Sardegna
+476,Ilaria,Anguissola,Operatore Logistico,Emilia-Romagna
+477,Marcello,Majorana,Addetto Consegne,Liguria
+478,Tiziano,Palombi,Supervisore di Zona,Trentino-Alto Adige
+479,Ninetta,Bonaventura,Tecnico Manutentore,Liguria
+480,Gabriella,Stoppani,Operatore Logistico,Sicilia
+481,Rosalia,Benedetti,Coordinatore Operativo,Marche
+482,Ermenegildo,Bignardi,Coordinatore Operativo,Valle d'Aosta
+483,Arsenio,Cicilia,Coordinatore Operativo,Basilicata
+484,Etta,Carli,Specialista IT,Basilicata
+485,Rita,Garzoni,Tecnico Manutentore,Trentino-Alto Adige
+486,Maria,Passalacqua,Coordinatore Operativo,Campania
+487,Rita,Monteverdi,Addetto Consegne,Sicilia
+488,Vittoria,Donarelli,Assistente Clienti,Puglia
+489,Ennio,Sabbatini,Specialista IT,Friuli-Venezia Giulia
+490,Carolina,Magnani,Specialista IT,Puglia
+491,Paulina,Vasari,Consulente Commerciale,Valle d'Aosta
+492,Ernesto,Smirnoff,Coordinatore Operativo,Sardegna
+493,Aria,Stucchi,Addetto Consegne,Marche
+494,Marisa,Basso,Operatore Logistico,Lombardia
+495,Enzo,Naccari,Assistente Clienti,Friuli-Venezia Giulia
+496,Achille,Fusani,Consulente Commerciale,Puglia
+497,Romolo,Govoni,Operatore Logistico,Lazio
+498,Domenico,Puccini,Supervisore di Zona,Basilicata
+499,Maura,Guidotti,Coordinatore Operativo,Marche
+500,Tiziano,Bramante,Addetto Consegne,Calabria
+501,Gianpietro,Mazzanti,Addetto Consegne,Sicilia
+502,Annunziata,Redi,Coordinatore Operativo,Lazio
+503,Arnulfo,Casalodi,Specialista IT,Valle d'Aosta
+504,Damiano,Romiti,Supervisore di Zona,Valle d'Aosta
+505,Santino,Parisi,Addetto Consegne,Calabria
+506,Letizia,Sagredo,Consulente Commerciale,Valle d'Aosta
+507,Amleto,Tosi,Specialista IT,Calabria
+508,Cesare,Morricone,Coordinatore Operativo,Basilicata
+509,Pierangelo,Sandi,Addetto Consegne,Umbria
+510,Stefani,Dossetti,Supervisore di Zona,Sicilia
+511,Rodolfo,Bruscantini,Supervisore di Zona,Sicilia
+512,Gustavo,Amato,Consulente Commerciale,Abruzzo
+513,Mirco,Zetticci,Consulente Commerciale,Emilia-Romagna
+514,Antonio,Baggio,Consulente Commerciale,Marche
+515,Gabriele,Grasso,Supervisore di Zona,Emilia-Romagna
+516,Gianni,Leonetti,Consulente Commerciale,Valle d'Aosta
+517,Mario,Rusticucci,Addetto Consegne,Abruzzo
+518,Laura,Passalacqua,Consulente Commerciale,Veneto
+519,Ciro,Ungaretti,Specialista IT,Sardegna
+520,Virgilio,Anastasi,Tecnico Manutentore,Umbria
+521,Ermes,Callegaro,Operatore Logistico,Friuli-Venezia Giulia
+522,Ubaldo,Praga,Addetto Consegne,Friuli-Venezia Giulia
+523,Gioacchino,Malacarne,Assistente Clienti,Campania
+524,Gianfranco,Fermi,Specialista IT,Lombardia
+525,Vittoria,Peranda,Operatore Logistico,Sicilia
+526,Arturo,Tarantino,Consulente Commerciale,Piemonte
+527,Rosalia,Moretti,Consulente Commerciale,Sicilia
+528,Iolanda,Ortolani,Tecnico Manutentore,Molise
+529,Ezio,Galvani,Coordinatore Operativo,Marche
+530,Fabrizio,Torricelli,Coordinatore Operativo,Campania
+531,Ilaria,Rubbia,Assistente Clienti,Toscana
+532,Maura,Zanichelli,Consulente Commerciale,Abruzzo
+533,Tatiana,Lupo,Operatore Logistico,Campania
+534,Martino,Armellini,Addetto Consegne,Toscana
+535,Maria,Zeffirelli,Assistente Clienti,Umbria
+536,Antonello,Tarantini,Specialista IT,Umbria
+537,Priscilla,Roccabonella,Assistente Clienti,Basilicata
+538,Agostino,Ammaniti,Operatore Logistico,Molise
+539,Alberico,Mozart,Assistente Clienti,Trentino-Alto Adige
+540,Michelangelo,Bevilacqua,Consulente Commerciale,Liguria
+541,Alessia,Errani,Addetto Consegne,Campania
+542,Maura,Mancini,Supervisore di Zona,Umbria
+543,Temistocle,Abbagnale,Addetto Consegne,Sardegna
+544,Gianfranco,Comisso,Coordinatore Operativo,Lombardia
+545,Ubaldo,Turati,Consulente Commerciale,Basilicata
+546,Sergius,Musatti,Supervisore di Zona,Molise
+547,Annalisa,Molesini,Supervisore di Zona,Lazio
+548,Emma,Amato,Supervisore di Zona,Lombardia
+549,Eliana,Ligorio,Supervisore di Zona,Sardegna
+550,Roberta,Pisano,Supervisore di Zona,Valle d'Aosta
+551,Ignazio,Maccanelli,Assistente Clienti,Toscana
+552,Durante,Rusticucci,Operatore Logistico,Sicilia
+553,Gaspare,Pezzali,Operatore Logistico,Lombardia
+554,Matilda,Gabba,Specialista IT,Toscana
+555,Vanessa,Campanella,Specialista IT,Trentino-Alto Adige
+556,Ermes,Luria,Specialista IT,Liguria
+557,Giuliana,Rossellini,Consulente Commerciale,Sicilia
+558,Calcedonio,Antonucci,Supervisore di Zona,Trentino-Alto Adige
+559,Pasquale,Inzaghi,Assistente Clienti,Veneto
+560,Paolo,Coppola,Specialista IT,Lombardia
+561,Raffaella,Tomasetti,Operatore Logistico,Toscana
+562,Giuliano,Ferrabosco,Operatore Logistico,Puglia
+563,Ettore,Fantoni,Supervisore di Zona,Lazio
+564,Giulia,Vendetti,Consulente Commerciale,Trentino-Alto Adige
+565,Teresa,Valmarana,Addetto Consegne,Emilia-Romagna
+566,Loretta,Mazzocchi,Tecnico Manutentore,Trentino-Alto Adige
+567,Marcantonio,Blasi,Consulente Commerciale,Campania
+568,Adelasia,Pareto,Specialista IT,Piemonte
+569,Baldassare,Garozzo,Operatore Logistico,Molise
+570,Roberto,Tasca,Coordinatore Operativo,Basilicata
+571,Matteo,Palladio,Specialista IT,Trentino-Alto Adige
+572,Roberta,Petrocelli,Consulente Commerciale,Toscana
+573,Raimondo,Trentini,Consulente Commerciale,Campania
+574,Hugo,Ruffini,Consulente Commerciale,Liguria
+575,Amedeo,Balla,Addetto Consegne,Piemonte
+576,Ansaldo,Cimarosa,Tecnico Manutentore,Piemonte
+577,Raffaello,Verga,Consulente Commerciale,Sicilia
+578,Franco,Ughi,Consulente Commerciale,Marche
+579,Gustavo,Sabatini,Coordinatore Operativo,Trentino-Alto Adige
+580,Valeria,Sollima,Coordinatore Operativo,Umbria
+581,Margherita,Castellitto,Consulente Commerciale,Veneto
+582,Nedda,Trombetta,Addetto Consegne,Piemonte
+583,Giuseppe,Tanzini,Supervisore di Zona,Abruzzo
+584,Nadia,Tartini,Addetto Consegne,Calabria
+585,Gianpietro,Zanzi,Operatore Logistico,Emilia-Romagna
+586,Cesare,Bellucci,Specialista IT,Liguria
+587,Guglielmo,Porcellato,Assistente Clienti,Puglia
+588,Costantino,Ajello,Coordinatore Operativo,Sicilia
+589,Costantino,Faugno,Coordinatore Operativo,Toscana
+590,Romina,Pacelli,Addetto Consegne,Marche
+591,Gioacchino,Almagià,Specialista IT,Campania
+592,Mario,Malpighi,Specialista IT,Abruzzo
+593,Rita,Pavone,Supervisore di Zona,Piemonte
+594,Geronimo,Viola,Assistente Clienti,Friuli-Venezia Giulia
+595,Bianca,Salieri,Operatore Logistico,Valle d'Aosta
+596,Alberico,Pisani,Consulente Commerciale,Valle d'Aosta
+597,Luigi,Carnera,Tecnico Manutentore,Emilia-Romagna
+598,Severino,Balotelli,Assistente Clienti,Abruzzo
+599,Benito,Cugia,Operatore Logistico,Molise
+600,Sonia,Giannini,Coordinatore Operativo,Lombardia

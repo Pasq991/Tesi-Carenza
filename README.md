@@ -1,7 +1,4 @@
-# Tesi-Carenza
- 
-Come avviare l'applicazione (Windows)
-per testare l'applicazione senza dover installare Python o configurare librerie:
+Per testare l'applicazione senza dover installare Python o configurare librerie:
 
 Vai nella sezione Releases (oppure clicca su Releases nella colonna a destra).
 Scarica l'archivio Progetto_Tesi_Carenza.zip.

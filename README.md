@@ -1,5 +1,5 @@
 # Tesi-Carenza
-Progetto Tesi Carenza Pasquale 
+ 
 Come avviare l'applicazione (Windows)
 Per testare l'applicazione senza dover installare Python o configurare librerie:
 
